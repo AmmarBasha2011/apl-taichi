@@ -1,20 +1,20 @@
 {
-  "name": "taichi",
-  "package": "taichi",
-  "version": "1.0.0",
-  "title": "مكتبة taichi — مكتبة taichi للغة APL للغة APL",
-  "description": "مكتبة taichi للغة APL. كلمات عربية للغة APL تلف حزمة taichi.",
-  "entry": "taichi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taichi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taichi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taichi"
+ "name": "taichi",
+ "package": "taichi",
+ "version": "1.0.0",
+ "title": "مكتبة taichi للغة APL",
+ "description": "مكتبة taichi للغة APL. كلمات عربية للغة APL تلف حزمة taichi.",
+ "entry": "taichi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taichi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taichi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taichi"
 }
