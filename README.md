@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة taichi للغة APL
 
 مكتبة taichi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `taichi`.
